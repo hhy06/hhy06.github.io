@@ -28,3 +28,4 @@ extra_javascript:
 
 hooks:
   - hooks/reverse_nav.py
+  - hooks/home_index.py
